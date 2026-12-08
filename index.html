@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BRUMA · Café de especialidad de tueste lento y listening bar con sesiones sonoras originales en el corazón de la ciudad.">
+  <title>BRUMA · Café de Especialidad &amp; Espacio Sonoro</title>
+
+  <!-- Favicon del proyecto usando el logotipo propio -->
+  <link rel="icon" type="image/png" href="img/logo-bruma.png">
+
+  <!-- Tipografías editoriales con respaldo nativo del sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos principal (ruta relativa para GitHub Pages y apertura local) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Enlace de accesibilidad para lectores de pantalla y teclado -->
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- =========================================================
+       CABECERA PRINCIPAL: Logotipo, nombre de marca y menú
+       ========================================================= -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="BRUMA Café y Sonido, ir al inicio">
+        <img src="img/logo-bruma.png" alt="Logotipo de BRUMA: disco de vinilo con grano de café en el centro" width="46" height="46">
+        <div class="brand-text">
+          <span class="brand-name">BRUMA</span>
+          <span class="brand-tagline">Café &amp; Espacio Sonoro</span>
+        </div>
+      </a>
+
+      <!-- Botón de menú móvil accesible -->
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="menu-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Menú de navegación con enlaces funcionales a cada sección -->
+      <nav class="main-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#propuesta">Filosofía</a></li>
+          <li><a href="#multimedia">Vídeo y Audio</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#reserva" class="nav-cta">Reservar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- =========================================================
+         SECCIÓN HERO / PORTADA: Presentación y llamada a la acción
+         ========================================================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Tueste artesanal · Listening Bar · Madrid</p>
+          <h1>Tueste lento.<br>Sonido cálido.</h1>
+          <p class="hero-lead">
+            Un refugio urbano pensado para quienes disfrutan del café de especialidad sin prisas,
+            la acústica en madera y sesiones musicales envolventes mientras trabajan, leen o desconectan.
+          </p>
+
+          <!-- Llamadas a la acción (CTA) -->
+          <div class="hero-actions">
+            <a href="#reserva" class="btn btn-primary">Reserva tu sesión</a>
+            <a href="#multimedia" class="btn btn-secondary">Escuchar ambiente</a>
+          </div>
+
+          <!-- Indicadores clave de propuesta de valor -->
+          <dl class="hero-metrics">
+            <div>
+              <dt>Microlotes</dt>
+              <dd>100% origen ético</dd>
+            </div>
+            <div>
+              <dt>Acústica</dt>
+              <dd>Vinilo y lo-fi original</dd>
+            </div>
+            <div>
+              <dt>Aforo</dt>
+              <dd>24 plazas sin ruido</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="img/hero-cafe.jpg"
+            alt="Interior soleado de la cafetería BRUMA con barra de roble, máquina espresso, estantería de vinilos y luz de mañana entrando por un ventanal arqueado"
+            width="1600"
+            height="1000">
+          <figcaption class="hero-badge">
+            <span>Sesión de mañana</span>
+            <strong>08:30 – 20:30 · C/ del Eco, 14</strong>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN PROPUESTA DE VALOR Y PÚBLICO OBJETIVO
+         ========================================================= -->
+    <section class="section pillars" id="propuesta">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Nuestra esencia</p>
+          <h2>Tres pilares para bajar el ritmo de la ciudad</h2>
+          <p class="section-intro">
+            Diseñado para creativos, estudiantes y amantes del buen café (22–38 años) que buscan
+            un entorno cuidado tanto en la taza como en el paisaje sonoro.
+          </p>
+        </header>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <figure class="pillar-media">
+              <img
+                src="img/tueste-artesanal.jpg"
+                alt="Bolsa de café de origen único Etiopía Yirgacheffe junto a una taza cerámica con latte art sobre posavasos de piedra travertino"
+                width="1200"
+                height="900">
+            </figure>
+            <div class="pillar-body">
+              <span class="card-tag">01 · Café de especialidad</span>
+              <h3>Tueste semanal en microlotes</h3>
+              <p>
+                Trabajamos con fincas de Etiopía, Colombia y Guatemala mediante tueste medio-ligero
+                para preservar las notas florales, dulces y limpias de cada cosecha.
+              </p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <figure class="pillar-media">
+              <img
+                src="img/espacio-vinilo.jpg"
+                alt="Tocadiscos de nogal reproduciendo un vinilo de BRUMA bajo la luz cálida de una lámpara ámbar"
+                width="1200"
+                height="900">
+            </figure>
+            <div class="pillar-body">
+              <span class="card-tag">02 · Cultura sonora</span>
+              <h3>Escucha analógica y curaduría</h3>
+              <p>
+                Cada franja horaria tiene su propia atmósfera musical: piano ambiental por la mañana,
+                jazz contemporáneo al mediodía y sesiones lo-fi al caer la tarde.
+              </p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <figure class="pillar-media">
+              <img
+                src="img/comunidad-creativa.jpg"
+                alt="Mesa de trabajo tranquila con café filtrado frío en vaso de cristal, auriculares de estudio y cuaderno de lino con pluma"
+                width="1200"
+                height="900">
+            </figure>
+            <div class="pillar-body">
+              <span class="card-tag">03 · Espacio consciente</span>
+              <h3>Concentración y comunidad</h3>
+              <p>
+                Mesas amplias de roble, luz natural controlada y conexión estable para estudiar o diseñar
+                sin el bullicio habitual de las franquicias.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN MULTIMEDIA: Vídeo principal y recurso de sonido
+         (Con controles visibles y sin reproducción automática)
+         ========================================================= -->
+    <section class="section multimedia-section" id="multimedia">
+      <div class="container">
+        <header class="section-header section-header-light">
+          <p class="eyebrow eyebrow-gold">Experiencia audiovisual</p>
+          <h2>Descubre BRUMA en imagen y sonido</h2>
+          <p class="section-intro">
+            Pulsa reproducir cuando quieras ver la pieza de presentación o escuchar la banda sonora original
+            compuesta libre de derechos para nuestro espacio.
+          </p>
+        </header>
+
+        <div class="multimedia-grid">
+          <!-- Vídeo principal de la portada -->
+          <article class="media-card video-card">
+            <div class="media-card-header">
+              <span class="media-pill">Vídeo principal · 00:20</span>
+              <h3>Película de marca: &laquo;Sin prisa&raquo;</h3>
+            </div>
+
+            <div class="video-wrapper">
+              <video
+                controls
+                preload="metadata"
+                poster="img/video-poster.jpg"
+                aria-label="Vídeo promocional de BRUMA Café y Espacio Sonoro">
+                <source src="video/bruma-promo.mp4" type="video/mp4">
+                Tu navegador no admite la reproducción de vídeo HTML5. Puedes
+                <a href="video/bruma-promo.mp4">descargar el vídeo promocional aquí</a>.
+              </video>
+            </div>
+
+            <p class="media-caption">
+              Recorrido visual por la estética, el tueste artesanal y la identidad sonora del proyecto.
+              Formato MP4 (H.264 + AAC, 1280&times;720) con control manual de reproducción.
+            </p>
+          </article>
+
+          <!-- Recurso de sonido original sin autoplay -->
+          <article class="media-card audio-card">
+            <div class="media-card-header">
+              <span class="media-pill media-pill-terracotta">Audio original · 00:36</span>
+              <h3>Sesión Bruma Nº 01 &mdash; Mañana en el Obrador</h3>
+            </div>
+
+            <div class="audio-showcase">
+              <img
+                src="img/espacio-vinilo.jpg"
+                alt="Carátula de la Sesión Bruma número 01 con tocadiscos de nogal"
+                class="audio-cover"
+                width="1200"
+                height="900">
+
+              <div class="audio-meta">
+                <p class="audio-genre">Lo-Fi Neo-Soul · 88 BPM · Producción propia gratuita</p>
+                <p class="audio-desc">
+                  Piano eléctrico cálido, bajo suave y percusión analógica sintetizados íntegramente para
+                  acompañar la lectura y el diseño sin distracciones.
+                </p>
+
+                <!-- Visualizador decorativo estático -->
+                <div class="waveform-bars" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reproductor de audio nativo sin autoplay -->
+            <div class="audio-player-box">
+              <label for="audio-sesion" class="audio-label">Reproductor de la sesión sonora:</label>
+              <audio id="audio-sesion" controls preload="metadata">
+                <source src="audio/bruma-sesion-01.mp3" type="audio/mpeg">
+                <source src="audio/bruma-sesion-01.ogg" type="audio/ogg">
+                Tu navegador no soporta audio HTML5.
+              </audio>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN CARTA DESTACADA
+         ========================================================= -->
+    <section class="section menu-section" id="carta">
+      <div class="container menu-layout">
+        <div class="menu-intro">
+          <p class="eyebrow">Selección de temporada</p>
+          <h2>Carta breve, sabor preciso</h2>
+          <p>
+            Cada bebida se prepara al momento con agua filtrada mineralizada, leche fresca o bebida de
+            avena barista y granos recién molidos.
+          </p>
+          <a href="#reserva" class="btn btn-outline">Solicitar mesa para cata</a>
+        </div>
+
+        <div class="menu-list" role="region" aria-label="Carta destacada de bebidas y repostería">
+          <article class="menu-item">
+            <div>
+              <h3>V60 Etiopía Yirgacheffe</h3>
+              <p>Extracción manual en filtro · Notas a jazmín, bergamota y miel de azahar.</p>
+            </div>
+            <span class="menu-price">4,20 &euro;</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Flat White de la Casa</h3>
+              <p>Doble ristretto de Colombia Huila con microespuma sedosa.</p>
+            </div>
+            <span class="menu-price">3,40 &euro;</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Cold Brew Tónica &amp; Naranja</h3>
+              <p>Maceración en frío durante 18 horas sobre hielo cristalino y piel cítrica.</p>
+            </div>
+            <span class="menu-price">4,50 &euro;</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Brioche de Cardamomo y Nuez</h3>
+              <p>Horneado artesanal cada mañana en nuestro obrador local.</p>
+            </div>
+            <span class="menu-price">3,60 &euro;</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LLAMADA A LA ACCIÓN PRINCIPAL: Reserva tu sesión / Club
+         ========================================================= -->
+    <section class="section cta-section" id="reserva">
+      <div class="container cta-box">
+        <div class="cta-info">
+          <p class="eyebrow">Únete al club de escucha</p>
+          <h2>Reserva tu plaza o recibe la nueva sesión mensual</h2>
+          <p>
+            Asegura una mesa con toma de corriente para trabajar en calma o apúntate a nuestras
+            catas comentadas de los viernes por la tarde.
+          </p>
+          <ul class="cta-benefits">
+            <li>Primera degustación de filtro incluida al reservar sesión de tarde.</li>
+            <li>Acceso anticipado a nuestras listas de reproducción y sesiones propias.</li>
+            <li>Proyecto demostrativo académico: el formulario simula la confirmación sin almacenar datos reales.</li>
+          </ul>
+        </div>
+
+        <form class="booking-form" id="form-reserva" novalidate>
+          <div class="form-field">
+            <label for="nombre-visitante">Nombre o alias</label>
+            <input
+              type="text"
+              id="nombre-visitante"
+              name="nombre"
+              placeholder="Ej. Alex"
+              autocomplete="off"
+              required>
+          </div>
+
+          <div class="form-field">
+            <label for="correo-visitante">Correo de ejemplo</label>
+            <input
+              type="email"
+              id="correo-visitante"
+              name="correo"
+              placeholder="nombre@ejemplo.com"
+              autocomplete="off"
+              required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="franja-horaria">Franja preferida</label>
+              <select id="franja-horaria" name="franja">
+                <option value="Mañana (09:00 - 12:30)">Mañana · Enfoque (09:00 - 12:30)</option>
+                <option value="Mediodía (13:00 - 16:30)">Mediodía · Jazz suave (13:00 - 16:30)</option>
+                <option value="Tarde (17:00 - 20:00)">Tarde · Cata y vinilo (17:00 - 20:00)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="plazas">Plazas</label>
+              <select id="plazas" name="plazas">
+                <option value="1 persona">1 plaza individual</option>
+                <option value="2 personas">Mesa para 2</option>
+                <option value="Cata viernes">Cata de viernes</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Confirmar solicitud</button>
+
+          <p class="form-feedback" id="estado-reserva" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       PIE DE PÁGINA
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <img src="img/logo-bruma.png" alt="Emblema de BRUMA" width="40" height="40">
+          <span class="brand-name">BRUMA</span>
+        </div>
+        <p>
+          Marca ficticia creada para la práctica de Marketing Digital: diseño de portada web HTML5/CSS3
+          con integración multimedia libre de derechos.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#propuesta">Filosofía</a></li>
+          <li><a href="#multimedia">Vídeo y Audio</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#reserva">Reservar</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Horario ficticio</h4>
+        <ul>
+          <li>Lunes a Viernes: 08:30 &ndash; 20:30</li>
+          <li>Sábados y Domingos: 09:30 &ndash; 21:00</li>
+          <li>C/ del Eco, 14 &middot; Barrio de las Letras</li>
+          <li>Contacto demo: hola@brumacafe.example</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>BRUMA &middot; Práctica individual de Marketing Digital &middot; Recursos visuales, vídeo y música 100% originales sin ánimo comercial.</p>
+      <a href="#inicio" class="back-top">Volver arriba &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="creamBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#EFE7DA"/>
+    </radialGradient>
+    <linearGradient id="terracotta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC6B46"/>
+      <stop offset="100%" stop-color="#9E4728"/>
+    </linearGradient>
+    <linearGradient id="espresso" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#28201B"/>
+      <stop offset="100%" stop-color="#140F0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft rounded badge -->
+  <rect width="512" height="512" rx="112" fill="url(#creamBg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="#1C1714" stroke-opacity="0.10" stroke-width="2"/>
+
+  <!-- Vinyl concentric acoustic arcs -->
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#1C1714" stroke-width="2.5" stroke-opacity="0.16"/>
+  <path d="M 98 180 A 175 175 0 0 1 388 134" fill="none" stroke="#1C1714" stroke-width="4" stroke-linecap="round" stroke-opacity="0.82"/>
+  <path d="M 414 332 A 175 175 0 0 1 124 378" fill="none" stroke="#1C1714" stroke-width="4" stroke-linecap="round" stroke-opacity="0.82"/>
+
+  <path d="M 122 210 A 142 142 0 0 1 345 144" fill="none" stroke="url(#terracotta)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 390 302 A 142 142 0 0 1 167 368" fill="none" stroke="url(#terracotta)" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Inner vinyl disc -->
+  <circle cx="256" cy="256" r="110" fill="url(#espresso)"/>
+  <circle cx="256" cy="256" r="92" fill="none" stroke="#F7F3EC" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="256" cy="256" r="76" fill="none" stroke="#F7F3EC" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Center terracotta label -->
+  <circle cx="256" cy="256" r="56" fill="url(#terracotta)"/>
+
+  <!-- Stylized coffee bean / acoustic wave core -->
+  <path d="M 256 212 C 282 224, 286 276, 256 300 C 226 276, 230 224, 256 212 Z" fill="#F7F3EC"/>
+  <path d="M 256 218 C 266 238, 246 272, 256 294" fill="none" stroke="#9E4728" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Subtle tonearm / steam accent dot -->
+  <circle cx="378" cy="148" r="8" fill="#B85D3B"/>
+</svg>
